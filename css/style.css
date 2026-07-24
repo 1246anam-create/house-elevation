@@ -289,6 +289,25 @@ button {
     width: 100%;
 }
 
+/* Admin link in nav */
+.nav__link--admin {
+    background: var(--color-accent);
+    color: var(--color-black) !important;
+    padding: 0.3rem 0.9rem;
+    border-radius: 6px;
+    font-weight: var(--fw-semibold);
+    transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.nav__link--admin::after {
+    display: none;
+}
+
+.nav__link--admin:hover {
+    background: var(--color-warm-light);
+    transform: translateY(-1px);
+}
+
 /* Hamburger */
 .hamburger {
     display: none;
