@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern House Front Elevation</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="#" class="logo">
+        <span class="logo__icon">◈</span>
+        <span class="logo__text">ModernElevate</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#hero" class="nav__link active">Home</a></li>
+          <li class="nav__item"><a href="#showcase" class="nav__link">Design</a></li>
+          <li class="nav__item"><a href="#features" class="nav__link">Features</a></li>
+          <li class="nav__item"><a href="#gallery" class="nav__link">Gallery</a></li>
+          <li class="nav__item"><a href="#customize" class="nav__link">Customization</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__container">
+      <div class="hero__content">
+        <span class="hero__badge">Contemporary Architecture</span>
+        <h1 class="hero__title">Modern House <br><span class="hero__title-accent">Front Elevation</span></h1>
+        <p class="hero__desc">
+          A sophisticated minimalist residence featuring clean white lines, black aluminum windows,
+          warm ambient lighting, and elegant contemporary design. Experience modern living at its finest.
+        </p>
+        <div class="hero__actions">
+          <a href="#showcase" class="btn btn--primary">Explore Design</a>
+          <a href="#customize" class="btn btn--outline">Customize Your House</a>
+        </div>
+      </div>
+      <div class="hero__visual" id="heroVisual">
+        <!-- Mini house preview built with CSS -->
+        <div class="mini-house" id="miniHouse">
+          <div class="mini-house__roof"></div>
+          <div class="mini-house__body">
+            <div class="mini-house__window mini-house__window--lr"></div>
+            <div class="mini-house__window mini-house__window--rr"></div>
+            <div class="mini-house__door"></div>
+            <div class="mini-house__light mini-house__light--1"></div>
+            <div class="mini-house__light mini-house__light--2"></div>
+            <div class="mini-house__light mini-house__light--3"></div>
+          </div>
+          <div class="mini-house__base"></div>
+          <div class="mini-house__ground"></div>
+          <div class="mini-house__tree mini-house__tree--1"></div>
+          <div class="mini-house__tree mini-house__tree--2"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll Down</span>
+      <div class="hero__scroll-icon"></div>
+    </div>
+  </section>
+
+  <!-- ===== SHOWCASE SECTION ===== -->
+  <section class="showcase section" id="showcase">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__badge">Front Elevation</span>
+        <h2 class="section__title">House Elevation <span class="text-accent">Showcase</span></h2>
+        <p class="section__desc">
+          Explore the complete front elevation of our modern residence — a carefully composed
+          facade that balances minimalist aesthetics with functional architectural elements.
+        </p>
+      </div>
+
+      <div class="showcase__mode-toggle">
+        <button class="mode-btn active" id="dayModeBtn">
+          <span class="mode-btn__icon">☀️</span> Day View
+        </button>
+        <button class="mode-btn" id="nightModeBtn">
+          <span class="mode-btn__icon">🌙</span> Night View
+        </button>
+      </div>
+
+      <!-- MAIN HOUSE ELEVATION (CSS illustration) -->
+      <div class="elevation" id="elevation">
+        <!-- Sky / background -->
+        <div class="elevation__sky" id="elevationSky"></div>
+
+        <!-- Ground -->
+        <div class="elevation__ground" id="elevationGround"></div>
+
+        <!-- Boundary Wall -->
+        <div class="elevation__wall elevation__wall--left"></div>
+        <div class="elevation__wall elevation__wall--right"></div>
+        <div class="elevation__gate" id="elevationGate">
+          <div class="elevation__gate-panel elevation__gate-panel--l"></div>
+          <div class="elevation__gate-panel elevation__gate-panel--r"></div>
+        </div>
+        <div class="elevation__gate-post elevation__gate-post--l"></div>
+        <div class="elevation__gate-post elevation__gate-post--r"></div>
+
+        <!-- Main House Structure -->
+        <div class="house" id="house">
+          <!-- Roof -->
+          <div class="house__roof" id="houseRoof">
+            <div class="house__roof-edge"></div>
+          </div>
+
+          <!-- First Floor -->
+          <div class="house__floor house__floor--1" id="houseFloor1">
+            <!-- Windows first floor -->
+            <div class="window" data-type="large">
+              <div class="window__frame">
+                <div class="window__pane"></div>
+                <div class="window__divider-v"></div>
+                <div class="window__divider-h"></div>
+                <div class="window__reflection"></div>
+              </div>
+            </div>
+            <div class="window" data-type="large">
+              <div class="window__frame">
+                <div class="window__pane"></div>
+                <div class="window__divider-v"></div>
+                <div class="window__divider-h"></div>
+                <div class="window__reflection"></div>
+              </div>
+            </div>
+            <!-- Balcony -->
+            <div class="balcony">
+              <div class="balcony__rail"></div>
+              <div class="balcony__rail"></div>
+              <div class="balcony__rail"></div>
+              <div class="balcony__floor"></div>
+            </div>
+            <!-- Door first floor -->
+            <div class="door" id="mainDoor">
+              <div class="door__frame">
+                <div class="door__panel door__panel--l"></div>
+                <div class="door__panel door__panel--r"></div>
+                <div class="door__glass"></div>
+                <div class="door__handle door__handle--l"></div>
+                <div class="door__handle door__handle--r"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Second Floor -->
+          <div class="house__floor house__floor--2" id="houseFloor2">
+            <div class="window" data-type="small">
+              <div class="window__frame">
+                <div class="window__pane"></div>
+                <div class="window__divider-v"></div>
+                <div class="window__divider-h"></div>
+                <div class="window__reflection"></div>
+              </div>
+            </div>
+            <div class="window" data-type="small">
+              <div class="window__frame">
+                <div class="window__pane"></div>
+                <div class="window__divider-v"></div>
+                <div class="window__divider-h"></div>
+                <div class="window__reflection"></div>
+              </div>
+            </div>
+            <div class="window" data-type="small">
+              <div class="window__frame">
+                <div class="window__pane"></div>
+                <div class="window__divider-v"></div>
+                <div class="window__divider-h"></div>
+                <div class="window__reflection"></div>
+              </div>
+            </div>
+            <!-- Terrace door -->
+            <div class="door door--terrace">
+              <div class="door__frame">
+                <div class="door__panel door__panel--l"></div>
+                <div class="door__panel door__panel--r"></div>
+                <div class="door__glass"></div>
+              </div>
+            </div>
+            <!-- Terrace railing -->
+            <div class="terrace-railing"></div>
+          </div>
+
+          <!-- Exterior Lights -->
+          <div class="light sconce sconce--l" id="sconceL">
+            <div class="sconce__arm"></div>
+            <div class="sconce__glow" id="glowL"></div>
+          </div>
+          <div class="light sconce sconce--r" id="sconceR">
+            <div class="sconce__arm"></div>
+            <div class="sconce__glow" id="glowR"></div>
+          </div>
+          <div class="light porch-light" id="porchLight">
+            <div class="porch-light__glow" id="porchGlow"></div>
+          </div>
+        </div>
+
+        <!-- Pathway -->
+        <div class="pathway" id="pathway"></div>
+
+        <!-- Landscaping -->
+        <div class="landscaping" id="landscaping">
+          <div class="plant plant--1">
+            <div class="plant__pot"></div>
+            <div class="plant__foliage"></div>
+          </div>
+          <div class="plant plant--2">
+            <div class="plant__pot"></div>
+            <div class="plant__foliage"></div>
+          </div>
+          <div class="plant plant--3">
+            <div class="plant__pot"></div>
+            <div class="plant__foliage"></div>
+          </div>
+          <div class="plant plant--4">
+            <div class="plant__pot"></div>
+            <div class="plant__foliage"></div>
+          </div>
+          <div class="grass grass--1"></div>
+          <div class="grass grass--2"></div>
+          <div class="grass grass--3"></div>
+          <div class="grass grass--4"></div>
+          <div class="grass grass--5"></div>
+          <div class="grass grass--6"></div>
+        </div>
+
+        <!-- Stars (night mode) -->
+        <div class="stars" id="stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div><div class="star"></div><div class="star"></div>
+          <div class="star"></div>
+        </div>
+
+        <!-- Moon (night mode) -->
+        <div class="moon" id="moon"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__badge">Design Features</span>
+        <h2 class="section__title">Architectural <span class="text-accent">Elements</span></h2>
+        <p class="section__desc">
+          Every element of this modern residence is thoughtfully designed to create a harmonious
+          and sophisticated living environment.
+        </p>
+      </div>
+
+      <div class="features__grid">
+        <article class="feature-card">
+          <div class="feature-card__icon">▣</div>
+          <h3 class="feature-card__title">Minimalist Exterior</h3>
+          <p class="feature-card__desc">Clean lines, simple forms, and uncluttered architectural elements that embody modern design principles.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__icon">▢</div>
+          <h3 class="feature-card__title">White Exterior Walls</h3>
+          <p class="feature-card__desc">Bright white walls create a fresh, spacious, and elegant appearance that enhances natural light.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__icon">▨</div>
+          <h3 class="feature-card__title">Black Aluminum Windows</h3>
+          <p class="feature-card__desc">Modern black frames provide striking contrast against white walls while offering durability and style.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__icon">✦</div>
+          <h3 class="feature-card__title">Warm Lighting</h3>
+          <p class="feature-card__desc">Warm LED lights create a welcoming and luxurious atmosphere that highlights the architecture.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__icon">⊞</div>
+          <h3 class="feature-card__title">Modern Gate</h3>
+          <p class="feature-card__desc">A stylish dark aluminum gate with clean geometric design offers security and curb appeal.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__icon">❋</div>
+          <h3 class="feature-card__title">Natural Landscaping</h3>
+          <p class="feature-card__desc">Simple plants, grass, and greenery complement the modern architecture and soften the facade.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__badge">Gallery</span>
+        <h2 class="section__title">Design <span class="text-accent">Gallery</span></h2>
+        <p class="section__desc">
+          Browse through different views and design concepts of this modern residence.
+        </p>
+      </div>
+
+      <div class="gallery__grid">
+        <div class="gallery__item" data-view="front">
+          <div class="gallery__thumb gallery__thumb--front">
+            <div class="gallery__overlay">
+              <span class="gallery__label">Front Elevation</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-view="day">
+          <div class="gallery__thumb gallery__thumb--day">
+            <div class="gallery__overlay">
+              <span class="gallery__label">Daytime View</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-view="night">
+          <div class="gallery__thumb gallery__thumb--night">
+            <div class="gallery__overlay">
+              <span class="gallery__label">Nighttime View</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-view="gate">
+          <div class="gallery__thumb gallery__thumb--gate">
+            <div class="gallery__overlay">
+              <span class="gallery__label">Entrance Gate</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-view="entrance">
+          <div class="gallery__thumb gallery__thumb--entrance">
+            <div class="gallery__overlay">
+              <span class="gallery__label">Main Entrance</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-view="windows">
+          <div class="gallery__thumb gallery__thumb--windows">
+            <div class="gallery__overlay">
+              <span class="gallery__label">Window Design</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-view="lighting">
+          <div class="gallery__thumb gallery__thumb--lighting">
+            <div class="gallery__overlay">
+              <span class="gallery__label">Exterior Lighting</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-view="landscape">
+          <div class="gallery__thumb gallery__thumb--landscape">
+            <div class="gallery__overlay">
+              <span class="gallery__label">Landscaping</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Modal / Lightbox -->
+    <div class="modal" id="galleryModal">
+      <div class="modal__backdrop"></div>
+      <div class="modal__content">
+        <button class="modal__close" id="modalClose">&times;</button>
+        <div class="modal__view" id="modalView">
+          <div class="modal__illustration" id="modalIllustration"></div>
+        </div>
+        <div class="modal__info">
+          <h3 class="modal__title" id="modalTitle">Front Elevation</h3>
+          <p class="modal__desc" id="modalDesc">The complete front view showcasing the modern minimalist design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CUSTOMIZATION SECTION ===== -->
+  <section class="customize section" id="customize">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__badge">Interactive Design</span>
+        <h2 class="section__title">Customize Your <span class="text-accent">House</span></h2>
+        <p class="section__desc">
+          Experiment with different design options and see your changes in real time.
+        </p>
+      </div>
+
+      <div class="customize__layout">
+        <!-- Preview panel -->
+        <div class="customize__preview">
+          <div class="customize__house" id="customHouse">
+            <div class="customize__house-roof" id="customRoof"></div>
+            <div class="customize__house-body" id="customBody">
+              <div class="customize__window customize__window--l"></div>
+              <div class="customize__window customize__window--r"></div>
+              <div class="customize__door" id="customDoor"></div>
+              <div class="customize__light-bar" id="customLightBar"></div>
+            </div>
+            <div class="customize__house-base" id="customBase"></div>
+            <div class="customize__ground" id="customGround"></div>
+          </div>
+          <div class="customize__preview-label" id="previewLabel">Live Preview</div>
+        </div>
+
+        <!-- Controls panel -->
+        <div class="customize__controls">
+          <div class="customize__group">
+            <label class="customize__label">Exterior Wall Color</label>
+            <div class="customize__options" id="wallColorOptions">
+              <button class="customize__swatch active" data-color="#f5f5f0" style="background:#f5f5f0" title="White"></button>
+              <button class="customize__swatch" data-color="#e8e4db" style="background:#e8e4db" title="Warm White"></button>
+              <button class="customize__swatch" data-color="#d4d0c8" style="background:#d4d0c8" title="Light Grey"></button>
+              <button class="customize__swatch" data-color="#c9c0b0" style="background:#c9c0b0" title="Beige"></button>
+              <button class="customize__swatch" data-color="#b8b0a0" style="background:#b8b0a0" title="Warm Grey"></button>
+            </div>
+          </div>
+
+          <div class="customize__group">
+            <label class="customize__label">Window Frame Color</label>
+            <div class="customize__options" id="windowColorOptions">
+              <button class="customize__swatch active" data-color="#1a1a1a" style="background:#1a1a1a" title="Black"></button>
+              <button class="customize__swatch" data-color="#2d2d2d" style="background:#2d2d2d" title="Dark Grey"></button>
+              <button class="customize__swatch" data-color="#4a4a4a" style="background:#4a4a4a" title="Grey"></button>
+              <button class="customize__swatch" data-color="#8b7355" style="background:#8b7355" title="Bronze"></button>
+              <button class="customize__swatch" data-color="#f5f5f0" style="background:#f5f5f0; border:1px solid #ccc" title="White"></button>
+            </div>
+          </div>
+
+          <div class="customize__group">
+            <label class="customize__label">Gate Style</label>
+            <div class="customize__options" id="gateStyleOptions">
+              <button class="customize__opt-btn active" data-gate="modern">Modern</button>
+              <button class="customize__opt-btn" data-gate="classic">Classic</button>
+              <button class="customize__opt-btn" data-gate="minimal">Minimal</button>
+            </div>
+          </div>
+
+          <div class="customize__group">
+            <label class="customize__label">Entrance Door Style</label>
+            <div class="customize__options" id="doorStyleOptions">
+              <button class="customize__opt-btn active" data-door="modern">Modern</button>
+              <button class="customize__opt-btn" data-door="wooden">Wooden</button>
+              <button class="customize__opt-btn" data-door="glass">Glass</button>
+            </div>
+          </div>
+
+          <div class="customize__group">
+            <label class="customize__label">Exterior Lighting</label>
+            <div class="customize__toggle-row">
+              <span class="customize__toggle-label">Warm Lights</span>
+              <label class="toggle">
+                <input type="checkbox" id="lightToggle" checked>
+                <span class="toggle__slider"></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="customize__group">
+            <label class="customize__label">View Mode</label>
+            <div class="customize__toggle-row">
+              <span class="customize__toggle-label">Night Mode</span>
+              <label class="toggle">
+                <input type="checkbox" id="nightToggle">
+                <span class="toggle__slider"></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="customize__group">
+            <label class="customize__label">Landscaping</label>
+            <div class="customize__toggle-row">
+              <span class="customize__toggle-label">Show Plants</span>
+              <label class="toggle">
+                <input type="checkbox" id="plantToggle" checked>
+                <span class="toggle__slider"></span>
+              </label>
+            </div>
+          </div>
+
+          <button class="btn btn--outline customize__reset" id="resetCustomization">Reset All</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ARCHITECTURAL DETAILS SECTION ===== -->
+  <section class="details section" id="details">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__badge">Architectural Philosophy</span>
+        <h2 class="section__title">Design <span class="text-accent">Details</span></h2>
+        <p class="section__desc">
+          The thoughtful integration of materials, light, and form creates a residence that is both
+          beautiful and functional.
+        </p>
+      </div>
+
+      <div class="details__grid">
+        <div class="details__item">
+          <div class="details__number">01</div>
+          <h3 class="details__title">Minimalist Architecture</h3>
+          <p class="details__text">Clean geometric forms and simple massing define the architectural language. The design embraces the principle that less is more.</p>
+        </div>
+        <div class="details__item">
+          <div class="details__number">02</div>
+          <h3 class="details__title">Modern Materials</h3>
+          <p class="details__text">High-quality white render, aluminum window frames, and natural stone elements create a refined material palette.</p>
+        </div>
+        <div class="details__item">
+          <div class="details__number">03</div>
+          <h3 class="details__title">Color Combination</h3>
+          <p class="details__text">The classic white and black palette is enhanced with warm wood tones and natural greenery for balance.</p>
+        </div>
+        <div class="details__item">
+          <div class="details__number">04</div>
+          <h3 class="details__title">Lighting Design</h3>
+          <p class="details__text">Strategically placed LED lights accentuate architectural features and create a warm welcoming atmosphere during evening hours.</p>
+        </div>
+        <div class="details__item">
+          <div class="details__number">05</div>
+          <h3 class="details__title">Window Placement</h3>
+          <p class="details__text">Large windows on the ground floor connect interior spaces with the outdoors, while upper windows maintain privacy.</p>
+        </div>
+        <div class="details__item">
+          <div class="details__number">06</div>
+          <h3 class="details__title">Balance & Symmetry</h3>
+          <p class="details__text">A carefully proportioned facade with balanced window placement and centered entrance creates visual harmony.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <span class="logo__icon">◈</span>
+          <span class="logo__text">ModernElevate</span>
+          <p class="footer__desc">Creating sophisticated modern residences through thoughtful architectural design.</p>
+        </div>
+        <div class="footer__links">
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#showcase">Design</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#customize">Customization</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4 class="footer__heading">Contact</h4>
+          <p>hello@modernelevate.com</p>
+          <p>+1 (555) 123-4567</p>
+          <p>Los Angeles, CA</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 ModernElevate. All rights reserved. Designed with precision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Overlay for mobile menu -->
+  <div class="overlay" id="overlay"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
